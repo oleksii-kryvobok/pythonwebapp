@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="col-md-4 offset-md-4">
+    <h2>Реєстрація</h2>
+    <form method="POST">
+        <input type="text" name="username" class="form-control mb-2" placeholder="Придумайте логін" required>
+        <input type="password" name="password" class="form-control mb-2" placeholder="Придумайте пароль" required>
+        <button type="submit" class="btn btn-success w-100">Зареєструватися</button>
+    </form>
+</div>
+{% endblock %}

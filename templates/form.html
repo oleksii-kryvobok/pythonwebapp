@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+    {% if edit_task %}
+        <h2>Редагувати завдання</h2>
+        <form method="POST">
+            <input type="text" name="title" class="form-control mb-2" value="{{ edit_task.title }}">
+            <textarea name="description" class="form-control mb-2">{{ edit_task.description }}</textarea>
+            <button type="submit" class="btn btn-primary">Зберегти</button>
+        </form>
+    {% elif name %}
+        <h1>Привіт, {{ name }}!</h1>
+        <a href="/form">Назад</a>
+    {% else %}
+        <h2>Введіть ваше ім'я</h2>
+        <form method="POST">
+            <input type="text" name="name" class="form-control mb-2" required>
+            <button type="submit" class="btn btn-primary">Надіслати</button>
+        </form>
+    {% endif %}
+{% endblock %}
